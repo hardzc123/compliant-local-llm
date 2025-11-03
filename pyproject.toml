@@ -1,0 +1,17 @@
+[project]
+name = "compliant-local-llm"
+version = "0.1.0"
+description = "Pure PyTorch loaders for GPT-2 and LLaMA models with Ink-based chat UI."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "torch",
+    "sentencepiece",
+    "safetensors",
+    "regex",
+    "numpy",
+    "packaging"
+]
+
+[tool.uv]
+preferred-installer = "pip"

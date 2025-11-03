@@ -1,0 +1,6 @@
+torch
+sentencepiece
+safetensors
+regex
+numpy
+packaging
